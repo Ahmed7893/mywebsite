@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Taam-E-Khana: A new era of royal dining. Grand Opening February 3rd, 2026. Experience the fusion of tradition and luxury.">
+    <title>Taam-E-Khana | Grand Opening Feb 3rd 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    Taam-E-<span>Khana</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#reserve">Reserve</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content fade-in-up">
+            <h1>
+                <span>Grand Opening</span>
+                Taam-E-Khana
+            </h1>
+            <p>Where tradition meets royal elegance. Experience the finest culinary journey.</p>
+            <a href="#reserve" class="btn btn-filled">Book Your Table</a>
+        </div>
+    </section>
+
+    <section class="countdown-section">
+        <div class="container">
+            <h2 class="fade-in-up">Counting Down To The Feast</h2>
+            <div class="countdown-container fade-in-up" id="countdown">
+                <div class="time-unit">
+                    <span class="number" id="days">00</span>
+                    <span class="label">Days</span>
+                </div>
+                <div class="time-unit">
+                    <span class="number" id="hours">00</span>
+                    <span class="label">Hours</span>
+                </div>
+                <div class="time-unit">
+                    <span class="number" id="minutes">00</span>
+                    <span class="label">Minutes</span>
+                </div>
+                <div class="time-unit">
+                    <span class="number" id="seconds">00</span>
+                    <span class="label">Seconds</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img fade-in-up">
+                    <img src="assets/dish.png" alt="Signature Dish at Taam-E-Khana">
+                </div>
+                <div class="about-content fade-in-up">
+                    <h2>A Taste of Royalty</h2>
+                    <p>At Taam-E-Khana, we believe food is more than just sustenance; it is an art form, a history lesson, and a celebration of culture. Our chefs have curated a menu that traverses the ancient spice routes, bringing you flavors that were once reserved for kings and queens.</p>
+                    <p>Opening on February 3rd, 2026, we invite you to step into a world of opulence, where every dish tells a story and every bite is a memory in the making.</p>
+                    <a href="#menu" class="btn">Explore Cuisine</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-teaser">
+        <div class="container">
+            <div class="section-title fade-in-up">
+                <p>Culinary Masterpieces</p>
+                <h2>Signature Creations</h2>
+            </div>
+            <div class="dish-cards">
+                <div class="card fade-in-up">
+                    <h3>Royal Lamb Shank</h3>
+                    <span class="price">$45</span>
+                    <p>Slow-cooked for 12 hours in a secret blend of Kashmiri spices, served with saffron-infused rice.</p>
+                </div>
+                <div class="card fade-in-up">
+                    <h3>Emerald Paneer</h3>
+                    <span class="price">$32</span>
+                    <p>Homemade cottage cheese cubes simmered in a velvety spinach and mint gravy, garnished with silver leaf.</p>
+                </div>
+                <div class="card fade-in-up">
+                    <h3>Sultan's Gold Biryani</h3>
+                    <span class="price">$55</span>
+                    <p>A fragrant layered rice dish with marinated lamb, dried fruits, and edible 24k gold leaf.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reserve" class="reservation">
+        <div class="container">
+            <div class="reservation-content fade-in-up">
+                <h2>Secure Your Seat</h2>
+                <p class="mb-2">Be among the first to experience Taam-E-Khana. Reservations are now open for our grand opening week.</p>
+                <form onsubmit="event.preventDefault(); alert('Thank you! Your request has been received. We will contact you shortly to confirm.');">
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" class="form-control" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" class="form-control" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <select class="form-control">
+                            <option>Number of Guests</option>
+                            <option>2 People</option>
+                            <option>4 People</option>
+                            <option>6+ People</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-filled">Request Reservation</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="socials">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            <div class="footer-info">
+                <p>123 Royal Avenue, Food District, City</p>
+                <p>&copy; 2026 Taam-E-Khana. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
